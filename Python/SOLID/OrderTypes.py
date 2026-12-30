@@ -1,5 +1,5 @@
 from abc import ABC, abstractmethod
-from Python.SOLID.OrderManagement import Order
+from OrderManagement import Order
 
 
 class ShippingCostCalculator(ABC):

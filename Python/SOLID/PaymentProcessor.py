@@ -1,5 +1,5 @@
-from Python.SOLID.OrderManagement import Order
-from Python.SOLID.PaymentTypes import PaymentStrategy
+from OrderManagement import Order
+from PaymentTypes import PaymentStrategy
 
 
 class Payment:

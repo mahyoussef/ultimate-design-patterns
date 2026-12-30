@@ -1,6 +1,5 @@
 ## Abstraction (OOP)
 
-***
 
 ### What is an Abstract Base Class?
 
@@ -80,3 +79,7 @@ class Fish(Animal):
 f = Fish()
 
 ```
+
+***
+### What is the difference between a concrete class and an abstract class?
+Every class is either abstract or concrete. A class that has any abstract methods is abstract, any class that doesn't is concrete. It's just a way to differentiate the two types of classes. A base class can be either abstract or concrete and a derived class can be either abstract or concrete

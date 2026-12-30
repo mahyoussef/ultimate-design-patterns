@@ -4,3 +4,4 @@
 
 /.vs
 /PHP/vendor
+__pycache__/

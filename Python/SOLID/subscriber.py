@@ -1,4 +1,4 @@
-from Python.SOLID.SubscriberManagement import SubscriberManagement
+from SubscriberManagement import SubscriberManagement
 
 
 class Subscriber(SubscriberManagement):

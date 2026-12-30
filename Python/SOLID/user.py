@@ -1,5 +1,5 @@
-from Python.SOLID.SubscriberManagement import SubscriberManagement
-from Python.SOLID.UserManagement import UserManagement
+from SubscriberManagement import SubscriberManagement
+from UserManagement import UserManagement
 
 
 class User(UserManagement, SubscriberManagement):

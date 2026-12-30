@@ -1,4 +1,4 @@
-from Python.SOLID.user import User
+from user import User
 
 
 class NotificationService:

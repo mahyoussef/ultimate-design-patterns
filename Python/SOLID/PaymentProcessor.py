@@ -11,11 +11,11 @@ class Payment:
 
 
 class PaymentProcessor:
-    def __init__(self, payStrategy: PaymentStrategy):
-        self.payStrategy = payStrategy
+    def __init__(self, paymentType: PaymentStrategy):
+        self.paymentType = paymentType
 
-    def process_payment(self, order: Order):
+    def OrderPayment(self, order: Order):
         print(f"Processing payment for order: {order.get_name()}")
         print(f"Issuing payment for amount: {order.get_price()}")
 
-        self.payStrategy.processPayment(order.get_price())
+        self.paymentType.processPayment(order.get_price())
